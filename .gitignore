@@ -1,0 +1,12 @@
+.DS_Store
+.idea
+.venv
+*.txt
+*.docx
+*.png
+*.ics
+*.mp4
+*.webp
+html_dump/
+Images
+chat_attachments_*
